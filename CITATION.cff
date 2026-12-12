@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/ncmapss-protocol-sensitivity"
+keywords:
+  - "remaining useful life"
+  - "prognostics"
+  - "evaluation protocol"
+  - "benchmarking"
+  - "turbofan engine"
+  - "predictive maintenance"
+  - "N-CMAPSS"
+preferred-citation:
+  type: article
+  title: "The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: unpublished

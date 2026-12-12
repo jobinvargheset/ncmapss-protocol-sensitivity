@@ -1,0 +1,9 @@
+__pycache__/
+kaggle_output/results/cells/
+kaggle_output/results/tuning/
+kaggle_output/results/tune_partial/
+kaggle_output/results/metrics_long.csv
+kaggle_output/results/stdout_*.txt
+kaggle_output/results/jobs.json
+figures/
+submission_RESS/_build/supp.json

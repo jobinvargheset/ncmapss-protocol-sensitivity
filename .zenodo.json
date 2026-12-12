@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "Code for: The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS",
+  "description": "Code, analysis plan, predictions and result tables for the article \"The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS\" (manuscript prepared for Reliability Engineering & System Safety).",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "remaining useful life",
+    "prognostics",
+    "evaluation protocol",
+    "benchmarking",
+    "turbofan engine",
+    "predictive maintenance",
+    "N-CMAPSS"
+  ],
+  "language": "eng"
+}
