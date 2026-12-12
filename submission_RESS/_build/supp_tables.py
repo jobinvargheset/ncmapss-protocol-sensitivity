@@ -65,7 +65,7 @@ t = pd.read_csv(R + "table_friedman.csv"); ct = pd.crosstab([t.split, t.points],
 for s in ("official", "grouped", "leaky"):
     for k, kn in (("all", "all cycles"), ("trunc", "truncation"), ("late", "late life")): rows.append([s, kn] + [int(ct.loc[(s, k)].get(m, 0)) for m in O] + [int(ct.loc[(s, k)].sum())])
 rows.append(["All", ""] + [int((t.best == m).sum()) for m in O] + [len(t)]); assert len(t) == 1008
-add("Number of evaluation protocols in which each model had the best mean rank over the nine sub-datasets.", ["Split", "Scored points"] + [N[m] for m in O] + ["Total"], rows, [2.2, 2.8] + [2.1] * 8)
+add("Number of evaluation protocols in which each model had the best mean rank over the nine sub-datasets. Ties (74 protocols) are credited to the model listed first in Table 3 of the article; counting every tied model gives age 169, ExtraTrees 365, LightGBM 260, 1-D CNN 211 and GRU 80.", ["Split", "Scored points"] + [N[m] for m in O] + ["Total"], rows, [2.2, 2.8] + [2.1] * 8)
 
 # S8 ANOVA
 x = d[(d.points == "all") & (d.truth.astype(str).str.lower() == "true") & (d.metric == "rmse")].copy(); x["y"] = np.log(x.value)

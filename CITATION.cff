@@ -3,7 +3,7 @@ message: "If you use this code, please cite the article below."
 title: "Code for: The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS"
 type: software
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 authors:
   - family-names: "Varghese"
     given-names: "Jobin"
