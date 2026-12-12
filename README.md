@@ -1,5 +1,7 @@
 # The protocol picks the winner: how evaluation choices reorder remaining-useful-life models on N-CMAPSS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25116303.svg)](https://doi.org/10.5281/zenodo.25116303)
+
 Code, analysis plan, all predictions and result tables. Author: Jobin Varghese (Villa College).
 
 The study trains seven simple remaining-useful-life models on nine N-CMAPSS sub-datasets under 36 training protocols with ten seeds (22,680 fits), scores them in up to 32 ways, and measures how often one protocol choice reverses the order of two models beyond seed noise.
